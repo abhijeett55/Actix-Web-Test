@@ -1,0 +1,16 @@
+[package]
+name = "ActixWebApp"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+actix-web = "4.11.0"
+aws-config = "1.8.8"
+aws-sdk-dynamodb = "1.95.0"
+derive_more = "2.0.1"
+env_logger = "0.11.8"
+log = "0.4.28"
+serde = { version = "1.0.228", features = ["derive"] }
+strum = { version = "0.27.2", features = ["derive"] }
+strum_macros = "0.27.2"
+uuid = { version = "1.18.1", features = ["v4"] }
